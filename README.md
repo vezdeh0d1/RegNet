@@ -54,6 +54,22 @@ The system defines three main roles with different permissions:
 
 ---
 
+## Screenshots
+
+<table>
+  <tr>
+    <td><img src="./screenshots/anmeldung.png" alt="Anmeldung" width="400"/></td>
+    <td><img src="./screenshots/registrierung.png" alt="registrierung" width="400"/></td>
+  </tr>
+  <tr>
+    <td><img src="./screenshots/vorlage-erstellen.png" alt="Vorlage erstellen" width="400"/></td>
+    <td><img src="./screenshots/meldeformular-speichern.png" alt="Meldeformular speichern" width="400"/></td>
+  </tr>
+  
+</table>
+
+---
+
 ## How to Run
 
 Make sure Docker and Docker Compose are installed, then run:
