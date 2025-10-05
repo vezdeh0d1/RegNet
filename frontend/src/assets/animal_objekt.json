@@ -1,0 +1,137 @@
+[
+  {
+    "formular_id": "8366549881789260",
+    "formular_name": "Tierregistrierung – Hund",
+    "textfelder": [
+      { "feld_id": "6305029781843878", "feld_name": "Tierart", "type": "string", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": "Hund" },
+      { "feld_id": "8025204739135481", "feld_name": "Name", "type": "string", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": "Bello" },
+      { "feld_id": "7744712955549363", "feld_name": "Rasse", "type": "string", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": "Labrador Retriever" },
+      { "feld_id": "7209014035881972", "feld_name": "Farbe", "type": "string", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": "Schwarz" },
+      { "feld_id": "5372142938054591", "feld_name": "Mikrochip-Nummer", "type": "string", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": "DE-123-456-789" },
+      { "feld_id": "2108799558212680", "feld_name": "Besitzer: Name", "type": "string", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": "Max Mustermann" },
+      { "feld_id": "5839105532464531", "feld_name": "Besitzer: Telefon", "type": "string", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": "+49 151 23456789" },
+      { "feld_id": "2348959682872177", "feld_name": "Besitzer: E-Mail", "type": "string", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": "max@example.com" },
+      { "feld_id": "1994312108762235", "feld_name": "Kennzeichnungsnummer (Hundesteuer)", "type": "string", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": "HST-2025-001" }
+    ],
+    "zahlfelder": [
+      { "feld_id": "0557271908071081", "feld_name": "Gewicht (kg)", "type": "int", "trigger": { "enabled": false, "notify": "", "autoReject": "<=0" }, "value": 28 },
+      { "feld_id": "2293618201354054", "feld_name": "Schulterhöhe (cm)", "type": "int", "trigger": { "enabled": false, "notify": "", "autoReject": "<10" }, "value": 56 }
+    ],
+    "datumfelder": [
+      { "feld_id": "2326119809870340", "feld_name": "Geburtsdatum", "type": "date", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": "2020-03-14" },
+      { "feld_id": "9033788232071066", "feld_name": "Registriert am", "type": "date", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": "2025-09-20" }
+    ],
+    "boolfelder": [
+      { "feld_id": "9312017809926857", "feld_name": "Geimpft", "type": "boolean", "trigger": { "enabled": true, "notify": "tieramt@stadt.de", "autoReject": "" }, "value": true },
+      { "feld_id": "8608538734636061", "feld_name": "Kastriert", "type": "boolean", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": true },
+      { "feld_id": "0747544383976402", "feld_name": "Mikrochip vorhanden", "type": "boolean", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": true },
+      { "feld_id": "6428903399225338", "feld_name": "Listenhund", "type": "boolean", "trigger": { "enabled": true, "notify": "ordnungsamt@stadt.de", "autoReject": "" }, "value": false }
+    ]
+  },
+  {
+    "formular_id": "1322212409368355",
+    "formular_name": "Tierregistrierung – Katze",
+    "textfelder": [
+      { "feld_id": "9792517871154132", "feld_name": "Tierart", "type": "string", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": "Katze" },
+      { "feld_id": "0212881167769251", "feld_name": "Name", "type": "string", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": "Minka" },
+      { "feld_id": "4515561816264128", "feld_name": "Rasse", "type": "string", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": "Europäisch Kurzhaar" },
+      { "feld_id": "9344327009987069", "feld_name": "Farbe", "type": "string", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": "Getigert" },
+      { "feld_id": "2952613293436365", "feld_name": "Mikrochip-Nummer", "type": "string", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": "DE-987-654-321" },
+      { "feld_id": "1972398244767174", "feld_name": "Besitzer: Name", "type": "string", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": "Anna Müller" },
+      { "feld_id": "0708321465538549", "feld_name": "Besitzer: Telefon", "type": "string", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": "+49 171 99887766" },
+      { "feld_id": "4775168237353577", "feld_name": "Besitzer: E-Mail", "type": "string", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": "anna@example.com" }
+    ],
+    "zahlfelder": [
+      { "feld_id": "0613126512165189", "feld_name": "Gewicht (kg)", "type": "int", "trigger": { "enabled": false, "notify": "", "autoReject": "<=0" }, "value": 4 }
+    ],
+    "datumfelder": [
+      { "feld_id": "2147887043778922", "feld_name": "Geburtsdatum", "type": "date", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": "2022-05-02" },
+      { "feld_id": "9714850047807720", "feld_name": "Registriert am", "type": "date", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": "2025-09-21" }
+    ],
+    "boolfelder": [
+      { "feld_id": "8106057757062711", "feld_name": "Geimpft", "type": "boolean", "trigger": { "enabled": true, "notify": "tieramt@stadt.de", "autoReject": "" }, "value": true },
+      { "feld_id": "8382765519020788", "feld_name": "Kastriert", "type": "boolean", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": false },
+      { "feld_id": "5942592624721124", "feld_name": "Mikrochip vorhanden", "type": "boolean", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": true },
+      { "feld_id": "1534543833192172", "feld_name": "Freigänger", "type": "boolean", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": true }
+    ]
+  },
+  {
+    "formular_id": "9486721692747725",
+    "formular_name": "Tierregistrierung – Kaninchen",
+    "textfelder": [
+      { "feld_id": "0164217231512477", "feld_name": "Tierart", "type": "string", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": "Kaninchen" },
+      { "feld_id": "0069009581124613", "feld_name": "Name", "type": "string", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": "Hoppel" },
+      { "feld_id": "8621879917563702", "feld_name": "Rasse", "type": "string", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": "Zwergkaninchen" },
+      { "feld_id": "5325282988890951", "feld_name": "Farbe", "type": "string", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": "Weiß" }
+    ],
+    "zahlfelder": [
+      { "feld_id": "8234921306865304", "feld_name": "Gewicht (kg)", "type": "int", "trigger": { "enabled": false, "notify": "", "autoReject": "<=0" }, "value": 2 },
+      { "feld_id": "7469263209890355", "feld_name": "Ohrenlänge (cm)", "type": "int", "trigger": { "enabled": false, "notify": "", "autoReject": "<1" }, "value": 7 }
+    ],
+    "datumfelder": [
+      { "feld_id": "4715779953907417", "feld_name": "Geburtsdatum", "type": "date", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": "2023-04-10" }
+    ],
+    "boolfelder": [
+      { "feld_id": "1972191121658321", "feld_name": "Geimpft", "type": "boolean", "trigger": { "enabled": true, "notify": "tieramt@stadt.de", "autoReject": "" }, "value": true },
+      { "feld_id": "9064379525023233", "feld_name": "Kastriert", "type": "boolean", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": false }
+    ]
+  },
+  {
+    "formular_id": "4050959709275340",
+    "formular_name": "Tierregistrierung – Vogel",
+    "textfelder": [
+      { "feld_id": "6394074487559349", "feld_name": "Tierart", "type": "string", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": "Vogel" },
+      { "feld_id": "2428471842889464", "feld_name": "Name", "type": "string", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": "Kiki" },
+      { "feld_id": "3346527661577913", "feld_name": "Art (z. B. Wellensittich)", "type": "string", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": "Wellensittich" }
+    ],
+    "zahlfelder": [
+      { "feld_id": "8038277855076930", "feld_name": "Gewicht (kg)", "type": "int", "trigger": { "enabled": false, "notify": "", "autoReject": "<=0" }, "value": 1 },
+      { "feld_id": "9642553887390745", "feld_name": "Flügelspannweite (cm)", "type": "int", "trigger": { "enabled": false, "notify": "", "autoReject": "<5" }, "value": 30 }
+    ],
+    "datumfelder": [
+      { "feld_id": "4927114495407687", "feld_name": "Geburtsdatum", "type": "date", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": "2024-06-01" }
+    ],
+    "boolfelder": [
+      { "feld_id": "7538246289056984", "feld_name": "Geimpft", "type": "boolean", "trigger": { "enabled": true, "notify": "tieramt@stadt.de", "autoReject": "" }, "value": true },
+      { "feld_id": "0496002502664484", "feld_name": "Mikrochip vorhanden", "type": "boolean", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": false }
+    ]
+  },
+  {
+    "formular_id": "0690642343754213",
+    "formular_name": "Tierregistrierung – Reptil",
+    "textfelder": [
+      { "feld_id": "6779157978359890", "feld_name": "Tierart", "type": "string", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": "Schlange" },
+      { "feld_id": "0789703372240142", "feld_name": "Name", "type": "string", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": "Corni" },
+      { "feld_id": "3934131991676262", "feld_name": "Art (z. B. Kornnatter)", "type": "string", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": "Kornnatter" }
+    ],
+    "zahlfelder": [
+      { "feld_id": "9329779388842265", "feld_name": "Gewicht (kg)", "type": "int", "trigger": { "enabled": false, "notify": "", "autoReject": "<=0" }, "value": 1 },
+      { "feld_id": "2210304949198873", "feld_name": "Länge (cm)", "type": "int", "trigger": { "enabled": false, "notify": "", "autoReject": "<5" }, "value": 120 }
+    ],
+    "datumfelder": [
+      { "feld_id": "2125857982588177", "feld_name": "Geburtsdatum", "type": "date", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": "2021-11-05" }
+    ],
+    "boolfelder": [
+      { "feld_id": "6108216171657991", "feld_name": "Geimpft", "type": "boolean", "trigger": { "enabled": true, "notify": "tieramt@stadt.de", "autoReject": "" }, "value": false },
+      { "feld_id": "1298206578899485", "feld_name": "Geschütztes Tier", "type": "boolean", "trigger": { "enabled": true, "notify": "naturschutz@stadt.de", "autoReject": "" }, "value": false }
+    ]
+  },
+  {
+    "formular_id": "9107604986698367",
+    "formular_name": "Tierregistrierung – Sonstiges",
+    "textfelder": [
+      { "feld_id": "5107369687772180", "feld_name": "Tierart", "type": "string", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": "Igel" },
+      { "feld_id": "7732091065498296", "feld_name": "Name", "type": "string", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": "Spike" },
+      { "feld_id": "2262295863265744", "feld_name": "Spezifizierung", "type": "string", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": "Igel (gefunden)" }
+    ],
+    "zahlfelder": [
+      { "feld_id": "7659988433735455", "feld_name": "Gewicht (kg)", "type": "int", "trigger": { "enabled": false, "notify": "", "autoReject": "<=0" }, "value": 1 }
+    ],
+    "datumfelder": [
+      { "feld_id": "3946542268236503", "feld_name": "Geburtsdatum", "type": "date", "trigger": { "enabled": false, "notify": "", "autoReject": "" }, "value": "2023-08-15" }
+    ],
+    "boolfelder": [
+      { "feld_id": "2304238199628688", "feld_name": "Geimpft", "type": "boolean", "trigger": { "enabled": true, "notify": "tieramt@stadt.de", "autoReject": "" }, "value": false }
+    ]
+  }
+]

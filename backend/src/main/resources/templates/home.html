@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" th:replace="~{layout :: page}">
+
+<head>
+	<title>Home</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+</head>
+
+<body>
+	<th:block th:fragment="content">
+	<div class="container">
+		<h2>Welcome Team 404 </h2>
+		<p class="alert alert-info" th:text="${message}"></p>
+		<div sec:authorize="hasRole('USER')">Text visible to user.</div>
+    	<div sec:authorize="hasRole('ADMIN')">Text visible to admin.</div>
+		<div sec:authorize="hasRole('REPORTER')">Text visible to reporter.</div>
+   	 	<div sec:authorize="isAuthenticated()">Text visible only to authenticated users.</div>
+		<div sec:authorize="isAuthenticated()">
+			<form th:action="@{/logout}" method="post">
+			<button type="submit" class="btn btn-danger">Logout</button>
+
+			</form>
+	</div>
+	</th:block>
+</body>
+</html>

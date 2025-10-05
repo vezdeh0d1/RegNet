@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-SoproSpringApplication<spring-template-RegNet>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "de.sopro.SoproSpringApplication",
+            "projectName": "spring-template-RegNet",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}

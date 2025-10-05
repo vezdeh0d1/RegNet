@@ -1,0 +1,7 @@
+/* Custom CSS rules for web frontend */
+
+div.container { margin-bottom: 2em; }
+
+a.icon-link { margin-right: 1em; text-decoration: none; }
+
+form.delete-form { display: inline; line-height: inherit; vertical-align: middle; }

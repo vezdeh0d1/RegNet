@@ -1,0 +1,13 @@
+{
+  "name": "regnet",
+  "version": "0.0.1",
+  "description": "RegNet SP",
+  "author": "Andrei Kamkin <dafhiwi34@email.uni-kiel.de>",
+  "private": true,
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/app": "^7.0.0",
+    "@capacitor/cli": "^7.0.0",
+    "@capacitor/core": "^7.0.0"
+  }
+}

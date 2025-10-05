@@ -1,0 +1,76 @@
+plugins {
+    id 'org.springframework.boot' version '3.5.5'
+    id 'java'
+    id 'application'
+    id 'io.freefair.lombok' version '8.14.2'
+}
+
+group = 'de.sopro'
+version = '0.0.1-SNAPSHOT'
+
+java {
+    sourceCompatibility = '21'
+}
+
+repositories {
+    mavenCentral()
+}
+
+configurations {
+    developmentOnly
+    runtimeClasspath {
+        extendsFrom developmentOnly
+    }
+}
+
+dependencies {
+    implementation platform("org.springframework.boot:spring-boot-dependencies:3.5.5")
+    testImplementation platform("org.springframework.boot:spring-boot-dependencies:3.5.5")
+    implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
+    implementation 'org.springframework.boot:spring-boot-starter-security'
+    implementation 'org.springframework.boot:spring-boot-starter-thymeleaf'
+    implementation 'org.springframework.boot:spring-boot-starter-validation'
+    implementation 'org.springframework.boot:spring-boot-starter-web'
+    implementation 'org.thymeleaf.extras:thymeleaf-extras-springsecurity6'
+    implementation 'org.webjars:bootstrap:5.3.7'
+    implementation 'org.springframework.boot:spring-boot-starter-actuator:3.5.6'
+
+    implementation 'com.google.code.gson:gson:2.10.1'
+    implementation 'org.json:json:20231013'
+    implementation 'jakarta.persistence:jakarta.persistence-api:3.1.0'
+
+    implementation 'com.fasterxml.jackson.core:jackson-databind'
+
+    developmentOnly 'org.springframework.boot:spring-boot-devtools:3.5.5'
+    runtimeOnly 'com.h2database:h2'
+
+    testImplementation('org.springframework.boot:spring-boot-starter-test') {
+        exclude group: 'org.junit.vintage', module: 'junit-vintage-engine'
+    }
+    testImplementation 'org.springframework.security:spring-security-test'
+    annotationProcessor 'org.projectlombok:lombok'
+
+    testCompileOnly 'org.projectlombok:lombok'
+}
+
+test {
+    useJUnitPlatform()
+}
+
+// Make implicit dependency explicit
+startScripts {
+    dependsOn(bootJar)
+}
+
+
+// Define the main class for the "gradle run" task
+application {
+    mainClass = 'de.sopro.SoproSpringApplication'
+}
+
+
+// Disable generation of zip and tar distributions.
+tasks.distZip.enabled = false
+tasks.distTar.enabled = false
+tasks.bootDistZip.enabled = false
+tasks.bootDistTar.enabled = false

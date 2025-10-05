@@ -1,0 +1,12 @@
+{
+  "appId": "org.capacitor.quasar.app",
+  "appName": "RegNet App",
+  "webDir": "www",
+  "server": {
+    "url": "http://134.245.1.240:1501",
+    "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}

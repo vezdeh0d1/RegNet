@@ -1,0 +1,34 @@
+services:
+  spring:
+    build: ./backend
+    image: gradle:8.12.1-jdk21
+    container_name: spring
+    working_dir: /app
+    volumes:
+      - ./backend:/app:delegated
+      - gradle-cache:/home/gradle/.gradle
+    command: ["gradle", "clean", "bootRun", "--no-daemon"]
+    ports:
+      - "8080:8080"
+
+  web:
+    build:
+      context: ./frontend
+      target: dev
+    image: quasar-web:latest
+    container_name: quasar-web
+    depends_on:
+      - spring
+    volumes:
+      - ./frontend:/app:delegated
+      - /app/node_modules
+    ports:
+      - "8081:8081"
+      - "1501:8081"
+    environment:
+      CHOKIDAR_USEPOLLING: '1'
+      WATCHPACK_POLLING: 'true'
+      HOST: '0.0.0.0'
+
+volumes:
+  gradle-cache:
